@@ -1,0 +1,220 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@400;600;700");
+
+/* =====================
+   全体
+===================== */
+body {
+  background-color: #111111; /* 深い黒 */
+  color: #EEE; /* 薄いグレー */
+  font-family: "Open Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 40px;
+  text-align: center;
+}
+
+/* 見出し */
+h1, h2, h3 {
+  font-family: "Poppins", sans-serif;
+  color: #FFD700; /* ゴールド */
+  margin: 10px 0;
+  text-shadow: 0 0 5px rgba(255, 215, 0, 0.5); /* 高級感の光 */
+}
+
+/* コンテナ中央寄せ */
+.container {
+  width: 500px;
+  max-width: 100%; /* 画面幅より大きくならない */
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* カード共通 */
+.card-white {
+  background: #1c1c1c; /* 黒っぽいカード */
+  border: 2px solid #FFD700; /* ゴールド縁 */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(255, 215, 0, 0.2);
+  padding: 30px;
+  margin-bottom: 20px;
+  text-align: center;
+  min-width: 250px; /* カードが潰れない最小幅 */
+  box-sizing: border-box;
+}
+
+/* 丸い画像 */
+.img-circle {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  display: block;
+  margin: 0 auto 20px auto;
+  border: 2px solid #FFD700;
+  object-fit: cover; /* 画像の比率を崩さず表示 */
+}
+
+/* ボタン */
+button {
+  background-color: #000; /* 黒 */
+  color: #FFD700; /* ゴールド文字 */
+  border: 2px solid #FFD700;
+  padding: 10px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #FFD700;
+  color: #000;
+}
+
+/* SNSリスト */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0 15px;
+}
+
+.list-inline a {
+  color: #FFD700;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.list-inline a:hover {
+  text-decoration: underline;
+  opacity: 0.8;
+}
+
+/* =====================
+   レスポンシブ対応
+===================== */
+
+/* タブレット向け */
+@media (max-width: 960px) {
+  .container {
+    width: 400px;
+    padding: 15px;
+  }
+
+  .card-white {
+    padding: 25px;
+  }
+
+  .img-circle {
+    width: 130px;
+    height: 130px;
+  }
+
+  button {
+    padding: 8px 20px;
+    font-size: 15px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+}
+
+/* 小型タブレット / 大きめスマホ向け */
+@media (max-width: 720px) {
+  .container {
+    width: 90%;
+    max-width: 300px;
+    padding: 10px;
+  }
+
+  .card-white {
+    padding: 20px;
+    min-width: 220px;
+  }
+
+  .img-circle {
+    width: 110px;
+    height: 110px;
+  }
+
+  button {
+    padding: 7px 18px;
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  .list-inline > li {
+    padding: 0 10px;
+  }
+}
+
+/* スマホ向け */
+@media (max-width: 540px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 350px;
+    padding: 10px;
+  }
+
+  .card-white {
+    padding: 15px;
+    min-width: 200px;
+  }
+
+  .img-circle {
+    width: 90px;
+    height: 90px;
+  }
+
+  button {
+    padding: 6px 15px;
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  h3 {
+    font-size: 16px;
+  }
+
+  .list-inline > li {
+    display: block;
+    padding: 5px 0;
+  }
+}
